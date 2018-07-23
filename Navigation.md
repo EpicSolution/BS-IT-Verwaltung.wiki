@@ -59,4 +59,4 @@ Liste von ausgemusterten Komponenten (wenn zeit button mit hinzufügen)
 # Neubeschaffung
 Form mit Eingabe von alle nötigen Daten
 
-#
+Nachdem anlegen sollen die alten daten in der Form bestehen bleiben um identische Komponenten schnell eingeben zu können.
