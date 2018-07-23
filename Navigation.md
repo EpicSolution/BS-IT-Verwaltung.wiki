@@ -26,7 +26,22 @@ Löschen und bearbeiten
 
 # Räume
 Initial:
-Liste von Räumen + button zum hinzufügen neuer Lieferanten
+Liste von Räumen + button zum hinzufügen neuer Räumen
+
+pro Listeneintrag:
+Löschen und bearbeiten
+# Komponentenarten
+Initial:
+Liste von Kompnentenarten + button zum hinzufügen neuer Komponentenarten
+
+bei Kompnentenart können auch neue Komponentenattribute angelegt/bearbeitet und gelöscht werden.
+
+pro Listeneintrag:
+Löschen und bearbeiten
+
+# Benutzer
+Initial:
+Liste von Benutzer + button zum hinzufügen neuer Lieferanten
 
 pro Listeneintrag:
 Löschen und bearbeiten
@@ -37,5 +52,11 @@ Leere Liste. Suche mit Filter optionen.
 
 Falls User erlaubt -> Bei klick auf gefundene Komponente diese bearbeiten.
 
-# Wartung
+# Ausmusterung
 
+Liste von ausgemusterten Komponenten (wenn zeit button mit hinzufügen)
+
+# Neubeschaffung
+Form mit Eingabe von alle nötigen Daten
+
+#
